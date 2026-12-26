@@ -1,0 +1,1 @@
+Library members may borrow four books for fourteen days. Return overdue books at the library desk. Reference books must remain inside the library. Renewals are allowed once if no reservation exists.

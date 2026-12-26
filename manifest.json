@@ -1,0 +1,37 @@
+[
+  {
+    "filename": "exam_rules.txt",
+    "source_id": "exam_rules",
+    "publication_date": "2026-12-01",
+    "allowed_audience": "Public",
+    "extraction_status": "extracted"
+  },
+  {
+    "filename": "fees_info.txt",
+    "source_id": "fees_info",
+    "publication_date": "2026-12-01",
+    "allowed_audience": "Public",
+    "extraction_status": "extracted"
+  },
+  {
+    "filename": "handbook.pdf",
+    "source_id": "handbook",
+    "publication_date": "2026-12-01",
+    "allowed_audience": "Public",
+    "extraction_status": "extracted"
+  },
+  {
+    "filename": "leave_policy.txt",
+    "source_id": "leave_policy",
+    "publication_date": "2026-12-01",
+    "allowed_audience": "Public",
+    "extraction_status": "extracted"
+  },
+  {
+    "filename": "library_rules.txt",
+    "source_id": "library_rules",
+    "publication_date": "2026-12-01",
+    "allowed_audience": "Public",
+    "extraction_status": "extracted"
+  }
+]

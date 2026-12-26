@@ -1,0 +1,9 @@
+Library Handbook
+Fictional training document.
+Students may reserve two books online.
+Reservations expire after three working days.
+
+Examination Handbook
+Fictional training document.
+Candidates must bring a valid hall ticket.
+Late entry requires permission from the chief invigilator.
